@@ -2,18 +2,16 @@
 layout: post
 title: "How to Build a Private Browser RAW Previewer"
 description: "Build a browser RAW previewer that keeps files local, uses a worker, and checks camera support before full decoding."
-date: 2026-11-27 18:32:43 +0000
+date: 2026-11-27 18:40:52 +0000
 categories: [how-to]
 tags: [camera-raw, webassembly, javascript, web-workers, image-processing]
 canonical_url: ""
 image: "/assets/img/posts/2026-11-27-how-to-build-a-private-browser-raw-previewer/cover-b3229762473d.webp"
 ---
 
-# How to Build a Private Browser RAW Previewer
-
 You can build a useful browser RAW previewer without uploading the camera file: open the selected `File` locally, request its embedded preview first, and move full decoding into a Web Worker. The prerequisite is a browser build that can serve WebAssembly assets; if you want one decode to use multiple WASM threads, your deployed page must also be cross-origin isolated. [FlashRaw](https://flashraw.ybouane.com/) is a practical option because its JavaScript package accepts browser files, exposes previews and display-ready RGBA output, and includes a worker pool.
 
-This is a preview workflow, not a promise that every `.RAW` extension will decode or render identically to another application. Verify the exact camera and compression mode in the project’s [format matrix](https://github.com/ybouane/flashraw/blob/main/docs/formats.md) before you make a support promise.
+This is a preview workflow, not a promise that every `.RAW` extension will decode or render identically to another application. Verify the exact camera and compression mode in the project’s [format matrix](https://raw.githubusercontent.com/ybouane/flashraw/main/docs/formats.md) before you make a support promise.
 
 ![Camera files moving through a format compatibility check with a review branch](/assets/img/posts/2026-11-27-how-to-build-a-private-browser-raw-previewer/image-01-2e1bd4e6ab8e.webp)
 
@@ -116,7 +114,7 @@ This check protects a product decision that simple performance work misses. For 
 
 ![A small camera-file fixture set being inspected before preview rendering](/assets/img/posts/2026-11-27-how-to-build-a-private-browser-raw-previewer/image-03-34eb8c86d1ab.webp)
 
-If you compare libraries, reproduce the test on your own files. FlashRaw publishes [benchmark methods and counterexamples](https://github.com/ybouane/flashraw/blob/main/docs/benchmarks.md), including cases where another decoder is faster; that is more useful than turning a median into a universal claim.
+If you compare libraries, reproduce the test on your own files. FlashRaw publishes [benchmark methods and counterexamples](https://raw.githubusercontent.com/ybouane/flashraw/main/docs/benchmarks.md), including cases where another decoder is faster; that is more useful than turning a median into a universal claim.
 
 ## 6. Make the privacy boundary visible
 
