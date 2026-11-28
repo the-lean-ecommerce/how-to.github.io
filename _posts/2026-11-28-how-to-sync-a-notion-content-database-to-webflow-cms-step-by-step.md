@@ -2,14 +2,12 @@
 layout: post
 title: "How to Sync a Notion Content Database to Webflow CMS Step by Step"
 description: "Set up a controlled Notion-to-Webflow CMS sync with a field map, one-record test, and a practical monitoring checklist."
-date: 2026-11-28 20:28:12 +0000
+date: 2026-11-28 20:34:42 +0000
 categories: [how-to]
 tags: [notion, webflow, cms, content-operations, automation]
 canonical_url: ""
 image: "/assets/img/posts/2026-11-28-how-to-sync-a-notion-content-database-to-webflow-cms-step-by-step/cover-36c659d33f2d.webp"
 ---
-
-# How to Sync a Notion Content Database to Webflow CMS Step by Step
 
 You can sync a Notion content database to a Webflow CMS Collection by connecting both accounts, mapping like-for-like fields, testing one record, and only then enabling automatic sync. The dependable part is not the connection itself; it is agreeing on the field contract before live content starts moving.
 
