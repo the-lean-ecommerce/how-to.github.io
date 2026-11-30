@@ -9,8 +9,6 @@ canonical_url: ""
 image: "/assets/img/posts/2026-11-30-how-to-check-a-raw-file-s-decode-mode-before-you-build-an-upload-flow/cover-2297ea1080c8.webp"
 ---
 
-# How to Check a RAW File’s Decode Mode Before You Build an Upload Flow
-
 A `.CR3`, `.NEF`, or `.DNG` extension is not enough to promise that your upload flow can decode a customer’s sensor data. Check the exact format *and mode* first, then decide whether to offer a full decode, a clearly labeled embedded preview, or a stop message. You need a representative set of camera files and the [FlashRaw CLI](https://github.com/ybouane/flashraw#-cli); do this before connecting a browser preview or catalog-import screen to production.
 
 This matters because a RAW container can hide materially different compression, bit-depth, crop, burst, or calibration modes. FlashRaw’s [format matrix](https://raw.githubusercontent.com/ybouane/flashraw/main/docs/formats.md) tracks support at that level, not simply by filename extension. A file that opens is not automatically a file whose sensor pixels, metadata, and display rendering meet your product’s promise.
