@@ -2,7 +2,7 @@
 layout: post
 title: "How to Check a GLB Product Model Before Shopify Upload"
 description: "Check a GLB product model before Shopify upload by reviewing its format, shape, materials, size, and storefront display on desktop and mobile."
-date: 2026-12-05 07:27:50 +0000
+date: 2026-12-05 07:31:29 +0000
 categories: [how-to]
 tags: [shopify, 3d-models, glb, product-media, ecommerce]
 canonical_url: ""
