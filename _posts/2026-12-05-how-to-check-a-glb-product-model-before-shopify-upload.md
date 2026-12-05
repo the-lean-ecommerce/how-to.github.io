@@ -2,14 +2,12 @@
 layout: post
 title: "How to Check a GLB Product Model Before Shopify Upload"
 description: "Check a GLB product model before Shopify upload by reviewing its format, shape, materials, size, and storefront display on desktop and mobile."
-date: 2026-12-05 07:31:29 +0000
+date: 2026-12-05 07:36:58 +0000
 categories: [how-to]
 tags: [shopify, 3d-models, glb, product-media, ecommerce]
 canonical_url: ""
 image: "/assets/img/posts/2026-12-05-how-to-check-a-glb-product-model-before-shopify-upload/cover-6c4cc5c9c084.webp"
 ---
-
-# How to Check a GLB Product Model Before Shopify Upload
 
 Before adding a 3D model to a Shopify product, check the actual GLB file—not just a polished render. A browser preview plus a short format, material, and storefront review catches the problems that can make a model look wrong or load poorly after it becomes product media. You need the final `.glb` file and access to the product in Shopify.
 
