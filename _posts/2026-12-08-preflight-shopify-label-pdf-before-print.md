@@ -2,7 +2,7 @@
 layout: post
 title: "How to Preflight a Shopify Label PDF Before You Send It to Print"
 description: "Check page geometry, print risks, and barcode readability in a Shopify label PDF before sending the job to your printer."
-date: 2026-12-08 23:35:23 +0000
+date: 2026-12-08 23:35:48 +0000
 categories: [how-to]
 tags: [shopify, pdf, barcode-labels, print-preflight, ecommerce-operations]
 canonical_url: ""
