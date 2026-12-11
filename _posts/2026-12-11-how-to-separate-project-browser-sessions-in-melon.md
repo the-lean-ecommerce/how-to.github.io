@@ -9,8 +9,6 @@ canonical_url: ""
 image: "/assets/img/posts/2026-12-11-how-to-separate-project-browser-sessions-in-melon/cover-0a09adc44b1c.webp"
 ---
 
-# How to Separate Project Browser Sessions in Melon
-
 If switching repositories keeps putting the wrong client login, local preview, or documentation tab in front of you, create a separate Melon Space for each project. Point the Space at the project folder, open only that project’s tabs and tools there, and use its separate site data deliberately. You need Melon for macOS on Apple silicon and a local project folder; no Melon account is required for local Spaces.
 
 [Melon](https://melon.surf/) is a Chromium browser organized around Spaces: the project folder, tabs, terminal, editor, Git tools, notes, and agents can live together. Its [open-source project documentation](https://github.com/ybouane/melon) says each Space keeps its own cookies, logins, and site data. That makes a Space useful when a browser profile is too broad but a pile of tabs is too fragile.
